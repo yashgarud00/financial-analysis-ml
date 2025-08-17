@@ -1,0 +1,6 @@
+flask
+sqlalchemy
+pymysql
+pandas
+openpyxl
+requests
